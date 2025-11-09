@@ -72,26 +72,27 @@ export function AppLayout({ children }: { children: React.ReactNode }) {
           <SidebarMenu>
             {navItems.map((item) => (
               <SidebarMenuItem key={item.href}>
-                <Link href={item.href} legacyBehavior passHref>
-                  <SidebarMenuButton
-                    isActive={pathname === item.href}
-                    tooltip={{ children: item.label }}
-                  >
+                <SidebarMenuButton
+                  asChild
+                  isActive={pathname === item.href}
+                  tooltip={{ children: item.label }}
+                >
+                  <Link href={item.href}>
                     <item.icon />
                     <span>{item.label}</span>
-                  </SidebarMenuButton>
-                </Link>
+                  </Link>
+                </SidebarMenuButton>
               </SidebarMenuItem>
             ))}
           </SidebarMenu>
         </SidebarContent>
         <SidebarFooter>
-          <Link href="/login" legacyBehavior passHref>
-            <SidebarMenuButton tooltip={{ children: 'Logout' }}>
+          <SidebarMenuButton asChild tooltip={{ children: 'Logout' }}>
+            <Link href="/login">
               <LogOut />
               <span>Logout</span>
-            </SidebarMenuButton>
-          </Link>
+            </Link>
+          </SidebarMenuButton>
         </SidebarFooter>
       </Sidebar>
       <SidebarInset>
@@ -136,12 +137,12 @@ export function AppLayout({ children }: { children: React.ReactNode }) {
                 <span>Support</span>
               </DropdownMenuItem>
               <DropdownMenuSeparator />
-              <Link href="/login" passHref>
-                <DropdownMenuItem>
+              <DropdownMenuItem asChild>
+                <Link href="/login">
                   <LogOut className="mr-2 h-4 w-4" />
                   <span>Logout</span>
-                </DropdownMenuItem>
-              </Link>
+                </Link>
+              </DropdownMenuItem>
             </DropdownMenuContent>
           </DropdownMenu>
         </header>
