@@ -1,1 +1,5 @@
-// Flows will be imported for their side effects in this file.
+import { config } from 'dotenv';
+config();
+
+import '@/ai/flows/automated-reordering-notifications.ts';
+import '@/ai/flows/stock-level-optimization.ts';

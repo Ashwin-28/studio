@@ -1,3 +1,82 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "product-amul-milk",
+      "description": "Amul Taaza Toned Milk",
+      "imageUrl": "https://images.unsplash.com/photo-1610462372926-391a31dd04cb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtaWxrJTIwY2FydG9ufGVufDB8fHx8MTc2MjY3MDU2N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "milk carton"
+    },
+    {
+      "id": "product-parle-g",
+      "description": "Parle-G Biscuits",
+      "imageUrl": "https://images.unsplash.com/photo-1661416958387-00c93ada91ae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxiaXNjdWl0JTIwcGFja2V0fGVufDB8fHx8MTc2MjcwODgxMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "biscuit packet"
+    },
+    {
+      "id": "product-atta",
+      "description": "Aashirvaad Atta",
+      "imageUrl": "https://images.unsplash.com/photo-1761798355863-9b77d9002648?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmbG91ciUyMGJhZ3xlbnwwfHx8fDE3NjI2OTg1MTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "flour bag"
+    },
+    {
+      "id": "product-tomato",
+      "description": "Fresh tomatoes",
+      "imageUrl": "https://images.unsplash.com/photo-1518977822534-7049a61ee0c2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx0b21hdG9lc3xlbnwwfHx8fDE3NjI2MTc5Nzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tomatoes"
+    },
+    {
+      "id": "product-paneer",
+      "description": "Fresh Paneer",
+      "imageUrl": "https://images.unsplash.com/photo-1690403160225-3db8cc8babd5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwYW5lZXIlMjBjaGVlc2V8ZW58MHx8fHwxNzYyNzExMTUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "paneer cheese"
+    },
+    {
+      "id": "product-chips",
+      "description": "Lays Potato Chips",
+      "imageUrl": "https://images.unsplash.com/photo-1633536705449-905533e73cab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y2hpcHMlMjBiYWd8ZW58MHx8fHwxNzYyNzExMTUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chips bag"
+    },
+    {
+      "id": "product-dettol",
+      "description": "Dettol Handwash",
+      "imageUrl": "https://images.unsplash.com/photo-1645567455251-334ed4702f9b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzb2FwJTIwZGlzcGVuc2VyfGVufDB8fHx8MTc2MjcxMTE1MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "soap dispenser"
+    },
+    {
+      "id": "user-avatar-1",
+      "description": "User avatar for Priya Patel",
+      "imageUrl": "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx3b21hbiUyMGZhY2V8ZW58MHx8fHwxNzYyNjA5NDk5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman face"
+    },
+    {
+      "id": "user-avatar-2",
+      "description": "User avatar for Rohan Sharma",
+      "imageUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtYW4lMjBmYWNlfGVufDB8fHx8MTc2MjYxNzg2Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man face"
+    },
+    {
+      "id": "user-avatar-3",
+      "description": "User avatar for Anjali Mehta",
+      "imageUrl": "https://images.unsplash.com/photo-1546961329-78bef0414d7c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx3b21hbiUyMHBvcnRyYWl0fGVufDB8fHx8MTc2MjcwMjE5MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "user-avatar-4",
+      "description": "User avatar for Vikram Singh",
+      "imageUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjI2NDU4MTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "user-avatar-5",
+      "description": "User avatar for Sunita Desai",
+      "imageUrl": "https://images.unsplash.com/photo-1725028748781-7adb1df9a943?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwZXJzb24lMjBmYWNlfGVufDB8fHx8MTc2MjY1MjA5NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person face"
+    },
+    {
+      "id": "user-avatar-main",
+      "description": "Main user avatar for header",
+      "imageUrl": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhZG1pbnxlbnwwfHx8fDE3NjI3MTExNTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "admin"
+    }
+  ]
 }
